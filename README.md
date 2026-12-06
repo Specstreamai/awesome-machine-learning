@@ -1599,6 +1599,7 @@ be
 <a name="python-development tools"></a>
 #### Development Tools 
 * [CodeFlash.AI](https://www.codeflash.ai/) – CodeFlash.AI – Ship Blazing-Fast Python Code, Every Time.
+* [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured CSV datasets with source URLs for AI agents and data pipelines.
 
 <a name="ruby"></a>
 ## Ruby
